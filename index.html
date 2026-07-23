@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Currency Converter</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="bg-circle circle1"></div>
+    <div class="bg-circle circle2"></div>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+
+            <div class="logo">
+                <i class="fa-solid fa-money-bill-transfer"></i>
+            </div>
+
+            <h1>Currency Converter</h1>
+
+            <p>
+                Convert currencies instantly with live exchange rates.
+            </p>
+
+        </div>
+
+        <!-- Form -->
+        <form>
+
+            <!-- Amount -->
+
+            <div class="amount">
+
+                <label>
+                    <i class="fa-solid fa-wallet"></i>
+                    Amount
+                </label>
+
+                <input
+                    type="number"
+                    placeholder="Enter Amount"
+                    value="1"
+                    min="1"
+                >
+
+            </div>
+
+            <!-- Currency Dropdown -->
+
+            <div class="dropdown">
+
+                <!-- From -->
+
+                <div class="from">
+
+                    <label>From</label>
+
+                    <div class="select-container">
+
+                        <img src="https://flagsapi.com/US/flat/64.png">
+
+                        <select name="from"></select>
+
+                    </div>
+
+                </div>
+
+                <!-- Swap -->
+
+                <div class="swap-btn">
+
+                    <i class="fa-solid fa-right-left"></i>
+
+                </div>
+
+                <!-- To -->
+
+                <div class="to">
+
+                    <label>To</label>
+
+                    <div class="select-container">
+
+                        <img src="https://flagsapi.com/IN/flat/64.png">
+
+                        <select name="to"></select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Result Card -->
+
+            <div class="result-card">
+
+                <p class="live-text">
+                    🟢 Live Exchange Rate
+                </p>
+
+                <div class="msg">
+                    1 USD = 87 INR
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="button-group">
+
+                <button type="button" id="copyBtn">
+
+                    <i class="fa-regular fa-copy"></i>
+
+                    Copy Result
+
+                </button>
+
+                <button type="submit" id="convertBtn">
+
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+                    Convert Currency
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- JS Files -->
+
+    <script src="codes.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

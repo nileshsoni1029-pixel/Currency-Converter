@@ -1,0 +1,525 @@
+/* Google Font */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    position:relative;
+
+}
+
+/* ===========================
+      Background Blur
+=========================== */
+
+.bg-circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(100px);
+
+    z-index:-1;
+
+}
+
+.circle1{
+
+    width:300px;
+    height:300px;
+
+    background:#3b82f6;
+
+    top:-100px;
+    left:-100px;
+
+}
+
+.circle2{
+
+    width:320px;
+    height:320px;
+
+    background:#8b5cf6;
+
+    bottom:-120px;
+    right:-120px;
+
+}
+
+/* ===========================
+      Container
+=========================== */
+
+.container{
+
+    width:540px;
+
+    max-width:95%;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    color:white;
+
+    box-shadow:0 25px 50px rgba(0,0,0,.35);
+
+}
+
+/* ===========================
+      Header
+=========================== */
+
+.header{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.logo{
+
+    width:75px;
+    height:75px;
+
+    margin:auto;
+
+    margin-bottom:15px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:2rem;
+
+    color:white;
+
+}
+
+.header h1{
+
+    font-size:2rem;
+
+    margin-bottom:10px;
+
+}
+
+.header p{
+
+    color:#cbd5e1;
+
+    font-size:.95rem;
+
+}
+
+/* ===========================
+      Amount
+=========================== */
+
+.amount{
+
+    margin-bottom:25px;
+
+}
+
+.amount label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-weight:500;
+
+}
+
+.amount label i{
+
+    margin-right:6px;
+
+}
+
+.amount input{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.1);
+
+    color:white;
+
+    padding:0 18px;
+
+    font-size:1rem;
+
+}
+
+.amount input::placeholder{
+
+    color:#cbd5e1;
+
+}
+
+/* ===========================
+      Dropdown
+=========================== */
+
+.dropdown{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.from,
+.to{
+
+    flex:1;
+
+}
+
+.from label,
+.to label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-weight:500;
+
+}
+
+.select-container{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:rgba(255,255,255,.1);
+
+    border-radius:15px;
+
+    padding:12px;
+
+}
+
+.select-container img{
+
+    width:40px;
+
+    border-radius:50%;
+
+}
+
+.select-container select{
+
+    flex:1;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:white;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+}
+
+.select-container option{
+
+    color:black;
+
+}
+
+/* ===========================
+      Swap Button
+=========================== */
+
+.swap-btn{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    margin-bottom:2px;
+
+}
+
+.swap-btn:hover{
+
+    transform:rotate(180deg) scale(1.08);
+
+}
+
+.swap-btn i{
+
+    font-size:1.2rem;
+
+}
+
+/* ===========================
+      Result
+=========================== */
+
+.result-card{
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:20px;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+.live-text{
+
+    color:#cbd5e1;
+
+    margin-bottom:12px;
+
+}
+
+.msg{
+
+    color:#38bdf8;
+
+    font-size:1.5rem;
+
+    font-weight:600;
+
+    word-break:break-word;
+
+}
+
+/* ===========================
+      Button
+=========================== */
+
+button{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+    color:white;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+button i{
+
+    margin-right:8px;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(37,99,235,.4);
+
+}
+
+/* ===========================
+      Responsive
+=========================== */
+
+@media(max-width:600px){
+
+.container{
+
+    padding:25px;
+
+}
+
+.dropdown{
+
+    flex-direction:column;
+
+    align-items:stretch;
+
+}
+
+.swap-btn{
+
+    align-self:center;
+
+    margin:8px 0;
+
+}
+
+.header h1{
+
+    font-size:1.7rem;
+
+}
+
+.logo{
+
+    width:65px;
+    height:65px;
+
+}
+
+.msg{
+
+    font-size:1.2rem;
+
+}
+
+}
+
+#copyBtn{
+
+    width:100%;
+
+    height:50px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#1e293b;
+
+    color:white;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#copyBtn:hover{
+
+    background:#334155;
+
+    transform:translateY(-2px);
+
+}
+
+.button-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+#convertBtn{
+
+    height:60px;
+
+    font-size:1.05rem;
+
+}
+
+.amount input:focus{
+
+    border:2px solid #38bdf8;
+
+    box-shadow:0 0 15px rgba(56,189,248,.35);
+
+}
+
+.select-container:focus-within{
+
+    border:2px solid #38bdf8;
+
+    box-shadow:0 0 15px rgba(56,189,248,.25);
+
+}
+
+.msg{
+
+    transition:.3s;
+
+}
